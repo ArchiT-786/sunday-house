@@ -1,9 +1,7 @@
 {
-  "maintenance": true,
-  "restricted": true,
-  "allowedIps": [
-    "106.219.72.181"
-  ],
+  "maintenance": false,
+  "restricted": false,
+  "allowedIps": [],
   "launchAt": "2026-10-11T18:29:00.000Z",
   "showCountdown": true
 }
